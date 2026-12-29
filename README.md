@@ -1,0 +1,1 @@
+Reads piped clipboard po catalogs for email header templates using only python stdlib and renders a compact ascii coverage meter.
